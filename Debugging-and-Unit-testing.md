@@ -6,7 +6,7 @@ Otherwise follow the **Add a PHP interpreter** section then select the new inter
 ## Writing unit tests
 I'll probably hook you up with examples later, just remind me. 
 
-For now you can start by taking a look at files in your {PROJECT_PATH}\tests\ folder
+For now you can start by taking a look at files in your `{PROJECT_PATH}\tests\` folder
 
 # Setting up XDebug with PHPStorm
 We'll be mostly using the laravel debugbar and PHPunit because we need CI on our code but its
