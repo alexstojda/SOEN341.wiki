@@ -40,10 +40,10 @@ To install them : open Settings (CTRL + ALT + S) > Plugins > Click browse reposi
 ## Add a PHP interpreter (php-cli)
 1. Open File > Settings (CTRL + ALT + S) -> Languages & Frameworks > PHP
 2. Change language level to appropriate version. (We're using 7.2)
-3. Click the `...` next to CLI interpreter and hit the + to add a new one.
+3. Click the `...` next to CLI interpreter and hit the + to add a new one, name it as you wish.
 4. The path to the php executable is as follows `{LARAGON_INSTALL}\bin\php\{some_php_version_here}\php.exe`
-5. (Optional debugger step)
-6. Back in the 1st window you should go into the PHP Runtime tab and hit Sync Extensions w/ Interpreter.
+5. [*Optional debugger step*](https://github.com/alexstojda/SOEN341/wiki/Debugging-and-Unit-testing#setting-up-xdebug-with-phpstorm)
+6. Back in the 1st window you should go into the PHP Runtime tab and hit Sync Extensions with Interpreter.
 
 ## Half-life Terminal `as titled by @Evi1NoOb` (cmder.exe)
 *Not really required but will make life VERY easy*
