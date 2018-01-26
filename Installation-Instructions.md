@@ -50,7 +50,8 @@ To install them : open Settings (CTRL + ALT + S) > Plugins > Click browse reposi
 1. Open Settings (CTRL + ALT + S) -> Tools > Terminal
 2. Change Shell path to `{LARAGON_INSTALL}\bin\cmder\cmder.bat`
 
-PS: you wont have to add all the fun thing into PATH if you use it.
+PS: Basically saves you the trouble of adding everything to the PATH variable on your machine. 
+All the commands just work, no questions.
 
 ## Composer
 *Not really required but you'll be updating dependencies so why not make it safe, almost automatic and easy as hell*
