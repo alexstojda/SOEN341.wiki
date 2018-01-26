@@ -5,7 +5,7 @@ We'll be using laravel for this project and a good place to start learning all o
 
 You can find the install instructions [here](https://github.com/alexstojda/SOEN341/wiki/Installation-Instructions)
 
-As well as details on how to setup a debugging environment over [here]()
+As well as details on how to setup a debugging environment over [here](https://github.com/alexstojda/SOEN341/wiki/Debugging-and-Unit-testing)
 
 These are some coding conventions you should follow *--perhaps use lint tools to enfonce these?*
  - [HTML & CSS](https://github.com/alexstojda/SOEN341/wiki/HTML-&-CSS-coding-standards) *--we should add details for sass/less when we get there*
