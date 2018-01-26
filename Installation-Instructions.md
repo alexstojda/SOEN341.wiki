@@ -45,7 +45,7 @@ To install them : open Settings (CTRL + ALT + S) > Plugins > Click browse reposi
 5. [*Optional debugger step*](https://github.com/alexstojda/SOEN341/wiki/Debugging-and-Unit-testing#setting-up-xdebug-with-phpstorm)
 6. Back in the 1st window you should go into the PHP Runtime tab and hit Sync Extensions with Interpreter.
 
-##  Half-life Terminal `as titled by @Evi1NoOb` (cmder.exe) <img src="http://logok.org/wp-content/uploads/2015/06/Half-life-logo-150x150.png" height="38" width="38" align="right">
+##  Half-life Terminal `as titled by Evan` (cmder.exe) <img src="http://logok.org/wp-content/uploads/2015/06/Half-life-logo-150x150.png" height="38" width="38" align="right">
 *Not really required but will make life VERY easy*
 1. Open Settings (CTRL + ALT + S) -> Tools > Terminal
 2. Change Shell path to `{LARAGON_INSTALL}\bin\cmder\cmder.bat`
