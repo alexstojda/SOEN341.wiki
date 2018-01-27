@@ -7,6 +7,8 @@ You can find the install instructions [here](https://github.com/alexstojda/SOEN3
 
 As well as details on how to setup a debugging environment over [here](https://github.com/alexstojda/SOEN341/wiki/Debugging-and-Unit-testing)
 
+Files worked on in the resources folder, ie any javascript, css, or the fancier .less .sass .vue .jsx .ts, require a special step before they are actually used by the front-end. [Look here for details](https://github.com/alexstojda/SOEN341/wiki/Compiling-down-ressources-with-laravel-mix) but the tldr is to `npm run watch` in the project root via terminal.
+
 These are some coding conventions you should follow *--perhaps use lint tools to enfonce these?*
  - [HTML & CSS](https://github.com/alexstojda/SOEN341/wiki/HTML-&-CSS-coding-standards) *--we should add details for sass/less when we get there*
  - [JavaScript](https://github.com/alexstojda/SOEN341/wiki/JavaScript-coding-standards) *--definitely needs to be updated for newer javascript features & conventions*
