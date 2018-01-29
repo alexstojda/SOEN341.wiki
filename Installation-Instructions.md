@@ -11,7 +11,7 @@ You can continue setting up while it fetches all our dependencies for you.
 Since you're pulling this repo, laragon's automagic setup will be be slightly wrong. To fix it :
 1. Open Laragon's Menu
 2. Navigate to Apache > sites-enabled > auto.soen341.oo.conf
-3. Append `public/` to every instance of the directory path, i.e when you seen `.../SOEN341/<add here>`
+3. If it's not already there, append `public/` to every instance of the directory path, i.e when you seen `.../SOEN341/<add here>`
 4. You may need to restart the apache service for things to update.
 
 ## .env file
