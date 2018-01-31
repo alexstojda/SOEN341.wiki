@@ -12,3 +12,5 @@ Files worked on in the resources folder, ie any javascript, css, or the fancier 
 These are some coding conventions you should follow *--perhaps use lint tools to enfonce these?*
  - [HTML & CSS](https://github.com/alexstojda/SOEN341/wiki/HTML-&-CSS-coding-standards) *--we should add details for sass/less when we get there*
  - [JavaScript](https://github.com/alexstojda/SOEN341/wiki/JavaScript-coding-standards) *--definitely needs to be updated for newer javascript features & conventions*
+
+Our meeting minutes can be found here [Meeting Minutes](https://github.com/alexstojda/SOEN341/wiki/Minutes)
