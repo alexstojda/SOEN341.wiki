@@ -1,0 +1,1 @@
+[**Look through our minutes**](https://github.com/alexstojda/SOEN341/wiki/Minutes) **-** [**How to debug**](https://github.com/alexstojda/SOEN341/wiki/Debugging-and-Unit-testing) **-** [**Go back home**](https://github.com/alexstojda/SOEN341/wiki)
