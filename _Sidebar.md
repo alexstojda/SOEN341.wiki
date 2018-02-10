@@ -1,7 +1,7 @@
 ## Coding Conventions & Contribution Guidelines
 _Below are some useful coding standards you should abide by._
 * Create branches per user story / feature as much as possible.
-* Make sure your branches' builds go green on travis CI before attempting to make a PR.
+* Make sure your commit passed CI before making a PR.
 * Write descriptive commits that reference issues.
 * Specify `fixes | closes #<issue id>` at the end of your commits when appropriate.
 * [HTML & CSS](https://github.com/alexstojda/SOEN341/wiki/HTML-&-CSS-coding-standards)
