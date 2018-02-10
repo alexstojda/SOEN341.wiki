@@ -1,5 +1,5 @@
-## Below are the minutes from each team meeting
-
+## Meeting Minutes
+_Below are the minutes from each team meeting._
 ### Customer Meetings
 * [Customer Meeting 1 | 2018-01-26](https://github.com/alexstojda/SOEN341/wiki/Customer-Meeting-1) 
 
