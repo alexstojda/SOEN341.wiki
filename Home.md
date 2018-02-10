@@ -3,9 +3,9 @@ We'll be using laravel for this project and a good place to start learning all o
 - https://www.youtube.com/watch?v=U3rPtLW5iuI
 - https://www.youtube.com/watch?v=EU7PRmCpx-0&list=PLillGF-RfqbYhQsN5WMXy6VsDMKGadrJ-
 
-You can find the install instructions [here](https://github.com/alexstojda/SOEN341/wiki/1.-Installation-Instructions)
+**You can find the install instructions [here](https://github.com/alexstojda/SOEN341/wiki/1.-Installation-Instructions)**
 
-As well as details on how to setup a debugging environment over [here](https://github.com/alexstojda/SOEN341/wiki/2.-Debugging-and-Unit-testing)
+**As well as details on how to setup a debugging environment over [here](https://github.com/alexstojda/SOEN341/wiki/2.-Debugging-and-Unit-testing)**
 
 Files worked on in the resources folder, ie any javascript, css, or the fancier .less .sass .vue .jsx .ts, require a special step before they are actually used by the front-end. [Look here for details](https://github.com/alexstojda/SOEN341/wiki/3.-Compiling-down-ressources-with-laravel-mix) but the tldr is to `npm run watch` in the project root via terminal.
 
