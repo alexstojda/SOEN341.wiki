@@ -10,7 +10,7 @@ _Below are the minutes from each team meeting._
 * [Sprint Planning Meeting 1 | 2018-01-16](https://docs.google.com/document/d/1WGEwFUBa45h96FP1lWly0ops95cyJhRi_rHOGD7bzh8/edit?usp=sharing)
 
 ## References
-_Below are video and documentation you might need._
+_This is a good place to get help._
 ### Sites
 * [Laracasts](https://laracasts.com/)
 ### Documentation
