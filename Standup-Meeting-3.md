@@ -1,6 +1,6 @@
 February 5th, 2018 
 
-# Stand up meeting #2
+# Stand up meeting #3
 
 SOEN 341 - UC4
 
