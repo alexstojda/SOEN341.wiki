@@ -8,6 +8,7 @@ _Below are the minutes from each team meeting._
 * [Standup 2 | 2018-02-02](https://docs.google.com/document/d/1PQ2m64IjbrrJ2eNHXy7eDgfcx8h6kIUNYln02pwKZJQ/edit?usp=sharing)
 * [Standup 3 | 2018-02-05](https://github.com/alexstojda/SOEN341/wiki/Standup-Meeting-3)
 * [Standup 4 | 2018-02-14](https://docs.google.com/document/d/1JlxZ0LAF1CZHp6eOQ5VcykbCr2RR2Q6_jt6aqiReJ7M/edit?usp=sharing)
+* [Standup 5 | 2018-02-22](https://docs.google.com/document/d/1RAjWNaQICNQR3H5lmgxmG_-Ga3YaMoVO_Rg7XCtC9LA)
 
 ### Sprint Planning Meetings 
 * [Meeting 1 | 2018-01-16](https://docs.google.com/document/d/1WGEwFUBa45h96FP1lWly0ops95cyJhRi_rHOGD7bzh8/edit?usp=sharing)
