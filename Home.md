@@ -13,4 +13,5 @@ These are some coding conventions you should follow *--perhaps use lint tools to
  - [HTML & CSS](https://github.com/alexstojda/SOEN341/wiki/HTML-&-CSS-coding-standards) *--we should add details for sass/less when we get there*
  - [JavaScript](https://github.com/alexstojda/SOEN341/wiki/JavaScript-coding-standards) *--definitely needs to be updated for newer javascript features & conventions*
  - [JSON Responses](http://labs.omniti.com/labs/jsend)
+
 Our meeting minutes can be found in the sidebar
