@@ -9,9 +9,6 @@ We'll be using laravel for this project and a good place to start learning all o
 
 Files worked on in the resources folder, ie any javascript, css, or the fancier .less .sass .vue .jsx .ts, require a special step before they are actually used by the front-end. [Look here for details](https://github.com/alexstojda/SOEN341/wiki/3.-Compiling-down-ressources-with-laravel-mix) **but the tldr is to `yarn run watch`** in the project root via terminal.
 
-These are some coding conventions you should follow *--perhaps use lint tools to enforce these?*
- - [HTML & CSS](https://github.com/alexstojda/SOEN341/wiki/HTML-&-CSS-coding-standards) *--we should add details for sass/less when we get there*
- - [JavaScript](https://github.com/alexstojda/SOEN341/wiki/JavaScript-coding-standards) *--definitely needs to be updated for newer javascript features & conventions*
- - [JSON Responses](http://labs.omniti.com/labs/jsend)
+Our coding standards are defined and enforced by [this XML file](https://gist.github.com/alexstojda/13575eb450fd2c386322e40b1418be1f)
 
 Our meeting minutes can be found in the sidebar
