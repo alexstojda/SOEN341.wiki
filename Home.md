@@ -1,4 +1,4 @@
-Welcome to the SOEN341-UC4 wiki!
+Welcome to the SOEN343-TeamBanana(18) wiki!
 We'll be using laravel for this project and a good place to start learning all of this scary new tech is [Laracasts](https://laracasts.com/), specifically the [laravel from scratch series](https://laracasts.com/series/laravel-from-scratch-2017). Here are some more resources you might want to take a look at : 
 - https://www.youtube.com/watch?v=U3rPtLW5iuI
 - https://www.youtube.com/watch?v=EU7PRmCpx-0&list=PLillGF-RfqbYhQsN5WMXy6VsDMKGadrJ-
